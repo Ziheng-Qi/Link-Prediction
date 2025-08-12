@@ -21,6 +21,14 @@ dist/
 .idea/
 .vscode/
 
+# Cursor editor files
+.cursor/
+.cursorignore
+.cursorindexingignore
+
+# SpecStory session history
+.specstory/
+
 # Testing and tooling caches
 .pytest_cache/
 .mypy_cache/
